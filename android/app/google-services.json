@@ -1,0 +1,29 @@
+{
+    "project_info": {
+        "project_number": "886858199387",
+        "project_id": "meal-bridge-c6c61",
+        "storage_bucket": "meal-bridge-c6c61.firebasestorage.app"
+    },
+    "client": [
+        {
+            "client_info": {
+                "mobilesdk_app_id": "1:886858199387:android:0f45c040393793e878ea7e",
+                "android_client_info": {
+                    "package_name": "com.example.meal_bridge"
+                }
+            },
+            "oauth_client": [],
+            "api_key": [
+                {
+                    "current_key": "AIzaSyBmJuFRW3zM6Ut3AU5sesCXi9joSSbk95w"
+                }
+            ],
+            "services": {
+                "appinvite_service": {
+                    "other_platform_oauth_client": []
+                }
+            }
+        }
+    ],
+    "configuration_version": "1"
+}
